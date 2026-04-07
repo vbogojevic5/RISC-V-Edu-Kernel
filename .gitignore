@@ -1,0 +1,23 @@
+# Build output
+/build/
+kernel
+kernel.asm
+
+# Generated GDB helper (from Makefile)
+.gdbinit
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Debug / misc
+*.log
+core
+core.*
